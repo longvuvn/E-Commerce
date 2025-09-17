@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: common-service
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/longvuvn/config-server.git
+          username: ${GIT_USERNAME}
+          password: ${GIT_PASSWORD}
+
+
+server:
+  port: 8087
+
