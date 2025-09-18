@@ -7,6 +7,5 @@ spring:
     import: optional:configserver:http://localhost:8087
 
 
-
 server:
   port: 8084
