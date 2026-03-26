@@ -1,10 +1,10 @@
 # E-Commerce Microservices Platform
 
-## 📋 Tổng Quan
+## Tổng Quan
 
 Nền tảng E-Commerce được xây dựng theo kiến trúc **Microservices** sử dụng **Spring Boot** và **Spring Cloud**. Hệ thống cung cấp các dịch vụ quản lý đơn hàng, sản phẩm, người dùng, thanh toán, và thông báo.
 
-## 🏗️ Kiến Trúc Hệ Thống
+## Kiến Trúc Hệ Thống
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -37,7 +37,7 @@ Nền tảng E-Commerce được xây dựng theo kiến trúc **Microservices**
                                └─────────┘  └────────┘  └─────────┘
 ```
 
-## 🚀 Công Nghệ & Stack
+## Công Nghệ & Stack
 
 ### Backend Stack
 - **Java**: 21
@@ -62,7 +62,7 @@ Nền tảng E-Commerce được xây dựng theo kiến trúc **Microservices**
 - **JPA/Hibernate**: ORM layer
 - **Validation**: Spring Validation
 
-## 📦 Cấu Trúc Dự Án
+## Cấu Trúc Dự Án
 
 ```
 E-Commerce/
@@ -93,7 +93,7 @@ E-Commerce/
     └── Kafka Consumer
 ```
 
-## 🔧 Cài Đặt & Chạy Dự Án
+## Cài Đặt & Chạy Dự Án
 
 ### Yêu Cầu Hệ Thống
 - Java 21+
@@ -199,7 +199,7 @@ jwt.secret=your_secret_key
 jwt.expiration=86400000
 ```
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### User Service
 - `GET /users/{id}` - Get user by ID
@@ -225,7 +225,7 @@ jwt.expiration=86400000
 - `GET /payments/{id}` - Get payment details
 - `PUT /payments/{id}/status` - Update payment status
 
-## 🔒 Bảo Mật
+## Bảo Mật
 
 ### Authentication Flow
 1. User login qua User Service
@@ -239,7 +239,7 @@ jwt.expiration=86400000
 - ✅ Role-based Access Control (RBAC)
 - ✅ CORS Configuration
 
-## 📊 Monitoring & Observability
+## Monitoring & Observability
 
 ### Actuator Endpoints
 ```
@@ -252,14 +252,14 @@ GET /actuator/env - Environment info
 - **Zipkin** được tích hợp cho tracing request across services
 - View traces tại: `http://localhost:9411`
 
-## 📝 Logging
+## Logging
 
 Logs được cấu hình như sau:
 - **Console**: Real-time log output
 - **File**: Persistent logging (optional)
 - **Level**: INFO (Production), DEBUG (Development)
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Run tests for a specific service
@@ -270,7 +270,7 @@ mvn test
 mvn clean test
 ```
 
-## 🐳 Docker Deployment
+## Docker Deployment
 
 ```dockerfile
 # Example Dockerfile for a service
@@ -285,7 +285,7 @@ docker build -t ecommerce/product-service .
 docker run -p 8082:8082 ecommerce/product-service
 ```
 
-## 🔄 Message Flow (Kafka)
+## Message Flow (Kafka)
 
 1. **Product Service** → Publishes product events to Kafka
 2. **Order Service** → Consumes product events
@@ -297,7 +297,7 @@ Topics:
 - `payment-events`
 - `notification-events`
 
-## 📈 Roadmap
+## Roadmap
 
 - [ ] Implement API Rate Limiting
 - [ ] Add GraphQL Support
@@ -307,7 +307,7 @@ Topics:
 - [ ] Frontend Application (React/Vue)
 - [ ] Mobile App (Flutter/React Native)
 
-## 🤝 Đóng Góp
+## Đóng Góp
 
 ```bash
 1. Fork repository
@@ -317,17 +317,17 @@ Topics:
 5. Create Pull Request
 ```
 
-## 📄 License
+## License
 
 Dự án này được cấp phép under MIT License - xem [LICENSE](LICENSE) file.
 
-## 📧 Liên Hệ
+## Liên Hệ
 
 - **Author**: Long Vu
-- **Email**: longvu@example.com
+- **Email**: nguyenlongvu.dev@gmail.com
 - **GitHub**: [longvuvn](https://github.com/longvuvn)
 
-## 🔗 Tài Nguyên
+## Tài Nguyên
 
 - [Spring Boot Documentation](https://spring.io/projects/spring-boot)
 - [Spring Cloud Documentation](https://spring.io/projects/spring-cloud)
